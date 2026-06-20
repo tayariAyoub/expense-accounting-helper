@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "expense-accounting-helper"
+version = "1.0.0"
+description = "Small businesses lose time categorizing receipts and understanding monthly spending."
+requires-python = ">=3.10"
+dependencies = ["openpyxl>=3.1,<4", "Pillow>=10,<13", "reportlab>=4,<5", "pypdf>=5,<7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

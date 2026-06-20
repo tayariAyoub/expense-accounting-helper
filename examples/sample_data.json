@@ -1,0 +1,18 @@
+[
+  {
+    "expense_id": "EXP-001",
+    "date": "2026-06-02",
+    "category": "Software",
+    "vendor": "Cloud Tools",
+    "amount": 120,
+    "tax": 22.8
+  },
+  {
+    "expense_id": "EXP-002",
+    "date": "2026-06-04",
+    "category": "Travel",
+    "vendor": "Deutsche Bahn",
+    "amount": 89,
+    "tax": 6.2
+  }
+]
